@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>박선후 | Cloud Security Engineer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-base">
+  <!-- Navbar -->
+  <nav class="sticky top-0 z-50 bg-black/80 backdrop-blur-md border-b border-[#2a2a2a]">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="text-xl font-bold">
+        <span class="text-white">SH</span>
+        <span class="text-[#4FFFD4]"> /</span>
+      </div>
+      <div class="flex gap-8">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="min-h-screen flex items-center justify-center bg-grid relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-12 items-center scroll-fade visible">
+      <!-- Left: Icon Frame -->
+      <div class="flex justify-center md:justify-start">
+        <div class="icon-frame">
+          <div style="font-size: 48px; color: var(--accent); font-weight: bold;">
+            &lt; /&gt;
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Content -->
+      <div class="space-y-6">
+        <div>
+          <h1 class="text-5xl md:text-6xl font-bold text-white mb-2">
+            안녕하세요,
+          </h1>
+          <h2 class="text-5xl md:text-6xl font-bold text-white mb-2">
+            박선후입니다.
+          </h2>
+          <p class="text-3xl md:text-4xl font-bold text-[#4FFFD4]">
+            Cloud Security Engineer
+          </p>
+          <p class="text-2xl md:text-3xl font-semibold text-white mt-2">
+            SOC Specialist
+          </p>
+        </div>
+
+        <!-- Tech badges -->
+        <div class="flex flex-wrap gap-4 pt-4">
+          <div class="flex items-center justify-center w-12 h-12 bg-[#FF9900] rounded-lg font-bold text-white text-sm">
+            AWS
+          </div>
+          <div class="flex items-center justify-center w-12 h-12 bg-blue-600 rounded-lg font-bold text-white text-sm">
+            K8s
+          </div>
+          <div class="flex items-center justify-center w-12 h-12 bg-[#4FFFD4] rounded-lg font-bold text-black text-sm">
+            🔐
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Ticker -->
+  <section class="py-8 border-y border-[#2a2a2a] overflow-hidden">
+    <div class="ticker-container">
+      <div class="ticker">
+        <span class="ticker-item text-[#4FFFD4] font-semibold">AWS</span>
+        <span class="ticker-item text-[#888888]">/</span>
+        <span class="ticker-item text-[#4FFFD4] font-semibold">KUBERNETES</span>
+        <span class="ticker-item text-[#888888]">/</span>
+        <span class="ticker-item text-[#4FFFD4] font-semibold">SECURITY</span>
+        <span class="ticker-item text-[#888888]">/</span>
+        <span class="ticker-item text-[#4FFFD4] font-semibold">CLOUD NATIVE</span>
+        <span class="ticker-item text-[#888888]">/</span>
+        <span class="ticker-item text-[#4FFFD4] font-semibold">SOC</span>
+        <span class="ticker-item text-[#888888]">/</span>
+        <span class="ticker-item text-[#4FFFD4] font-semibold">IAM</span>
+        <span class="ticker-item text-[#888888]">/</span>
+        <span class="ticker-item text-[#4FFFD4] font-semibold">SIEM</span>
+        <span class="ticker-item text-[#888888]">/</span>
+        <span class="ticker-item text-[#4FFFD4] font-semibold">THREAT INTEL</span>
+        <span class="ticker-item text-[#888888]">/</span>
+
+        <!-- Duplicate for seamless loop -->
+        <span class="ticker-item text-[#4FFFD4] font-semibold">AWS</span>
+        <span class="ticker-item text-[#888888]">/</span>
+        <span class="ticker-item text-[#4FFFD4] font-semibold">KUBERNETES</span>
+        <span class="ticker-item text-[#888888]">/</span>
+        <span class="ticker-item text-[#4FFFD4] font-semibold">SECURITY</span>
+        <span class="ticker-item text-[#888888]">/</span>
+        <span class="ticker-item text-[#4FFFD4] font-semibold">CLOUD NATIVE</span>
+        <span class="ticker-item text-[#888888]">/</span>
+        <span class="ticker-item text-[#4FFFD4] font-semibold">SOC</span>
+        <span class="ticker-item text-[#888888]">/</span>
+        <span class="ticker-item text-[#4FFFD4] font-semibold">IAM</span>
+        <span class="ticker-item text-[#888888]">/</span>
+        <span class="ticker-item text-[#4FFFD4] font-semibold">SIEM</span>
+        <span class="ticker-item text-[#888888]">/</span>
+        <span class="ticker-item text-[#4FFFD4] font-semibold">THREAT INTEL</span>
+        <span class="ticker-item text-[#888888]">/</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto scroll-fade">
+      <h2 class="section-title text-white">About</h2>
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <!-- Left: Graphic -->
+        <div class="flex justify-center md:justify-start">
+          <div class="w-48 h-48 bg-gradient-to-br from-[#4FFFD4] to-[#2dd4bf] rounded-lg shadow-2xl flex items-center justify-center">
+            <div style="font-size: 5rem;">🔒</div>
+          </div>
+        </div>
+
+        <!-- Right: Text -->
+        <div class="space-y-4 text-[#888888] leading-relaxed">
+          <p>
+            <strong class="text-white">AWS 클라우드 인프라와 보안 운영</strong>을 전문으로 하는 Cloud Security Engineer입니다.
+          </p>
+          <p>
+            안전하고 확장 가능한 클라우드 아키텍처 설계와 <strong class="text-white">SOC 모니터링 운영</strong>을 통해 실시간 위협 탐지 및 대응을 수행합니다.
+          </p>
+          <p>
+            클라우드 네이티브 보안과 엔터프라이즈 환경 보호에 열정을 가지고 있으며, <strong class="text-white">AWS와 Kubernetes 기반의 보안 솔루션</strong> 구축 경험을 보유하고 있습니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20 px-6 bg-black/30">
+    <div class="max-w-6xl mx-auto scroll-fade">
+      <h2 class="section-title text-white">Skills</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Skill 1 -->
+        <div class="skill-card glow-hover">
+          <div class="skill-icon">☁️</div>
+          <h3 class="skill-name">Amazon Web Services</h3>
+          <p class="skill-desc">클라우드 인프라 설계 및 보안 운영</p>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="skill-card glow-hover">
+          <div class="skill-icon">⚙️</div>
+          <h3 class="skill-name">Kubernetes</h3>
+          <p class="skill-desc">컨테이너 오케스트레이션 보안</p>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="skill-card glow-hover">
+          <div class="skill-icon">🔐</div>
+          <h3 class="skill-name">Security Operations</h3>
+          <p class="skill-desc">SOC, SIEM, 위협 탐지 및 대응</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto scroll-fade">
+      <h2 class="section-title text-white">Certifications</h2>
+      <div class="bg-[#161616] border border-[#2a2a2a] rounded-lg overflow-hidden">
+        <!-- Cert 1 -->
+        <div class="cert-row">
+          <div class="cert-icon cert-aws">AWS</div>
+          <div class="flex-1">
+            <p class="cert-name">AWS Certified Solutions Architect – Associate</p>
+          </div>
+          <p class="cert-issuer">Amazon Web Services</p>
+        </div>
+
+        <!-- Cert 2 -->
+        <div class="cert-row">
+          <div class="cert-icon cert-aws-security">AWS</div>
+          <div class="flex-1">
+            <p class="cert-name">AWS Certified Security – Specialty</p>
+          </div>
+          <p class="cert-issuer">Amazon Web Services</p>
+        </div>
+
+        <!-- Cert 3 -->
+        <div class="cert-row">
+          <div class="cert-icon cert-naver">NCP</div>
+          <div class="flex-1">
+            <p class="cert-name">NAVER Cloud Platform Certified Professional</p>
+          </div>
+          <p class="cert-issuer">NAVER Cloud</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 px-6 bg-black/30">
+    <div class="max-w-6xl mx-auto scroll-fade">
+      <h2 class="section-title text-white">Projects</h2>
+      <div class="grid md:grid-cols-1 gap-8">
+        <!-- Project 1 -->
+        <div class="project-card glow-hover">
+          <div class="project-card-top"></div>
+          <div class="project-content">
+            <h3 class="project-title">Cloud Security Monitoring Dashboard</h3>
+            <p class="project-desc">
+              AWS CloudWatch와 Lambda 기반의 실시간 보안 이벤트 모니터링 대시보드입니다. VPC Flow Logs, CloudTrail, GuardDuty를 통합하여 중앙 집중식 위협 탐지 및 시각화를 제공합니다.
+            </p>
+            <div>
+              <span class="tech-badge">AWS CloudWatch</span>
+              <span class="tech-badge">Lambda</span>
+              <span class="tech-badge">GuardDuty</span>
+              <span class="tech-badge">CloudTrail</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card glow-hover">
+          <div class="project-card-top"></div>
+          <div class="project-content">
+            <h3 class="project-title">Kubernetes Cluster Hardening Automation</h3>
+            <p class="project-desc">
+              CIS Kubernetes Benchmark을 기반으로 한 자동화된 클러스터 보안 강화 시스템입니다. Network Policies, RBAC, Pod Security Policies를 자동으로 적용하고 컴플라이언스를 지속적으로 모니터링합니다.
+            </p>
+            <div>
+              <span class="tech-badge">Kubernetes</span>
+              <span class="tech-badge">RBAC</span>
+              <span class="tech-badge">Network Policies</span>
+              <span class="tech-badge">CIS Benchmark</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card glow-hover">
+          <div class="project-card-top"></div>
+          <div class="project-content">
+            <h3 class="project-title">SOC Incident Response Automation Platform</h3>
+            <p class="project-desc">
+              SIEM 연동 자동화된 위협 대응 플레이북 시스템입니다. 보안 이벤트 감지 시 자동으로 인시던트 조사, 격리, 복구 작업을 수행하며 Slack 및 Jira를 통한 팀 공동 대응을 지원합니다.
+            </p>
+            <div>
+              <span class="tech-badge">SIEM</span>
+              <span class="tech-badge">Automation</span>
+              <span class="tech-badge">Incident Response</span>
+              <span class="tech-badge">Integration</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto scroll-fade">
+      <h2 class="section-title text-white">Contact</h2>
+      <p class="text-[#888888] text-center mb-12 text-lg">Let's connect and build something secure.</p>
+      <div class="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/seonhu0810" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <div class="flex items-center gap-3">
+            <span>🔗</span>
+            <span class="font-semibold">LinkedIn</span>
+          </div>
+          <span class="text-[#4FFFD4]">↗</span>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/Daniel-810" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <div class="flex items-center gap-3">
+            <span>💻</span>
+            <span class="font-semibold">GitHub</span>
+          </div>
+          <span class="text-[#4FFFD4]">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 px-6 border-t border-[#2a2a2a]">
+    <div class="max-w-6xl mx-auto text-center text-[#888888]">
+      <p>© 2025 | 박선후</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
