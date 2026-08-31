@@ -151,6 +151,165 @@ body {
   background: linear-gradient(135deg, #2ac940, #00c73c);
 }
 
+.cert-kr {
+  background: linear-gradient(135deg, #4a5568, #2d3748);
+  font-size: 0.8rem;
+}
+
+/* Experience cards */
+.exp-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--bg-border);
+  border-radius: 12px;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+.exp-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--bg-border);
+  margin-bottom: 1.25rem;
+}
+
+.exp-company {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.exp-role {
+  color: var(--accent);
+  font-size: 0.95rem;
+  margin-top: 0.15rem;
+}
+
+.exp-period {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  white-space: nowrap;
+  padding-top: 0.25rem;
+}
+
+.exp-summary {
+  color: var(--text-primary);
+  font-weight: 600;
+  margin-bottom: 0.875rem;
+}
+
+.exp-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.exp-list li,
+.project-list li {
+  position: relative;
+  padding-left: 1.1rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.exp-list li::before,
+.project-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--accent);
+}
+
+/* Project extras */
+.project-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+
+.project-head .project-title {
+  margin-bottom: 0;
+}
+
+.project-meta {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.project-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.project-repo-link {
+  display: inline-block;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  text-decoration: none;
+  border-bottom: 1px solid var(--bg-border);
+  padding-bottom: 2px;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.project-repo-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* Skill card tags */
+.skill-tags {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--bg-border);
+}
+
+/* Activities */
+.activity-row {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--bg-border);
+}
+
+.activity-row:last-child {
+  border-bottom: none;
+}
+
+.activity-date {
+  color: var(--accent);
+  font-size: 0.85rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+  width: 5.5rem;
+  padding-top: 0.15rem;
+}
+
+.activity-desc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
 /* Section title styling */
 .section-title {
   font-size: 2.5rem;
@@ -305,5 +464,27 @@ body {
     flex-direction: column;
     text-align: center;
     gap: 1rem;
+  }
+
+  .exp-card {
+    padding: 1.5rem;
+  }
+
+  .project-content {
+    padding: 1.5rem;
+  }
+
+  .exp-period,
+  .project-meta {
+    white-space: normal;
+  }
+
+  .activity-row {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .activity-date {
+    width: auto;
   }
 }
